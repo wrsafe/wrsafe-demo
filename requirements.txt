@@ -1,0 +1,6 @@
+streamlit==1.48.1
+streamlit-authenticator==0.4.2
+SQLAlchemy==2.0.34
+pandas==2.2.2
+PyYAML==6.0.2
+bcrypt==4.1.3
